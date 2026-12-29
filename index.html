@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SOFTLY — маленький магазин больших объятий. Авторские мягкие игрушки ручной работы.">
+  <title>SOFTLY — игрушки с душой</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">✿ Маленькие радости уже здесь — доставка по всей России ✿</div>
+
+
+  <header class="header">
+    <a class="logo" href="#home">softly<span>✳</span></a>
+    <nav class="nav" id="nav">
+      <a href="#catalog">Игрушки</a>
+      <a href="#about">Наша история</a>
+      <a href="#care">Почему мы</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <button class="cart-button" id="cartButton" type="button">Корзина <span id="cartCount">0</span></button>
+    <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-controls="nav" aria-expanded="false">☰</button>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <span class="eyebrow">МАСТЕРСКАЯ ТЁПЛЫХ ИСТОРИЙ</span>
+        <h1>Обнимательные<br><em>создания</em><br>для важных моментов</h1>
+        <p>Каждая игрушка начинается с ткани, выкройки и нескольких аккуратных стежков. Мы шьём маленьких друзей вручную — с характером, теплом и вниманием к деталям.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#catalog">Найти своего друга <span>↗</span></a>
+          <a class="text-link" href="#about">Заглянуть в мастерскую →</a>
+        </div>
+        <div class="hero-note"><span>✦</span> Сделано руками, наполнено теплом</div>
+      </div>
+      <div class="hero-art">
+        <img src="mascot.jpg" alt="Мордочка сшитого пёсика крупным планом">
+        <span class="sticker sticker-one">made with<br>♥ stitch by stitch</span>
+        <span class="sticker sticker-two">один такой<br>на всём свете!</span>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div>
+        <span>ТЕПЛО В КАЖДОМ СТЕЖКЕ ✳ ДРУЗЬЯ НАВСЕГДА ✳ РУЧНАЯ РАБОТА С ЛЮБОВЬЮ ✳ ТЕПЛО В КАЖДОМ СТЕЖКЕ ✳ ДРУЗЬЯ НАВСЕГДА ✳ РУЧНАЯ РАБОТА С ЛЮБОВЬЮ ✳ </span>
+        <span>ТЕПЛО В КАЖДОМ СТЕЖКЕ ✳ ДРУЗЬЯ НАВСЕГДА ✳ РУЧНАЯ РАБОТА С ЛЮБОВЬЮ ✳ ТЕПЛО В КАЖДОМ СТЕЖКЕ ✳ ДРУЗЬЯ НАВСЕГДА ✳ РУЧНАЯ РАБОТА С ЛЮБОВЬЮ ✳ </span>
+      </div>
+    </div>
+
+    <section class="section catalog" id="catalog">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">ЗНАКОМЬТЕСЬ, ЭТО ОНИ</span>
+          <h2>Кто поселится<br><em>у тебя дома?</em></h2>
+        </div>
+        <p>У каждого свой характер, своя история<br>и очень много любви внутри</p>
+      </div>
+      <div class="products">
+        <article class="product-card">
+          <div class="product-image pink">
+            <span class="tag">ГРОМКИЙ ПРИЯТЕЛЬ</span>
+            <img src="dog-ryzhik.jpg" alt="Рыжая сшитая собачка">
+          </div>
+          <div class="product-info">
+            <div>
+              <h3>Пёсик Рыжик</h3>
+              <p>Любит прогулки и внимание</p>
+            </div>
+            <strong>2 900 ₽</strong>
+          </div>
+          <button class="add-button" type="button" data-product="Пёсик Рыжик">Добавить в корзину +</button>
+        </article>
+        <article class="product-card">
+          <div class="product-image yellow">
+            <span class="tag">МИЛЫЙ МАЛЫШ</span>
+            <img src="mouse-puff.jpg" alt="Сшитая игрушка мышка">
+          </div>
+          <div class="product-info">
+            <div>
+              <h3>Мышка Пуфф</h3>
+              <p>Крошечная, но с большим сердцем</p>
+            </div>
+            <strong>2 500 ₽</strong>
+          </div>
+          <button class="add-button" type="button" data-product="Мышка Пуфф">Добавить в корзину +</button>
+        </article>
+        <article class="product-card">
+          <div class="product-image green">
+            <span class="tag">ТИХИЙ ДРУГ</span>
+            <img src="otter-tisha.jpg" alt="Сшитая мягкая выдра">
+          </div>
+          <div class="product-info">
+            <div>
+              <h3>Выдра Тиша</h3>
+              <p>Обожает уютные вечера</p>
+            </div>
+            <strong>3 100 ₽</strong>
+          </div>
+          <button class="add-button" type="button" data-product="Выдра Тиша">Добавить в корзину +</button>
+        </article>
+        <article class="product-card">
+          <div class="product-image peach">
+            <span class="tag">НОВИНКА</span>
+            <img src="dog-bublik.jpg" alt="Вторая авторская сшитая собачка">
+          </div>
+          <div class="product-info">
+            <div>
+              <h3>Пёсик Бублик</h3>
+              <p>Немного озорства каждый день</p>
+            </div>
+            <strong>3 000 ₽</strong>
+          </div>
+          <button class="add-button" type="button" data-product="Пёсик Бублик">Добавить в корзину +</button>
+        </article>
+      </div>
+      <div class="center">
+        <a class="button outline" href="#custom">Хочу особенную игрушку ↗</a>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="about-art">
+        <img src="sewing-workshop.jpg" alt="Ткани и инструменты для шитья на столе">
+      </div>
+      <div class="about-copy">
+        <span class="eyebrow">ПРИВЕТ, МЫ SOFTLY!</span>
+        <h2>Не фабрика<br><em>Маленькая магия</em></h2>
+        <p>Всё началось с кусочка ткани, простой выкройки и желания создавать вещи, которые хочется беречь. Теперь в нашей мастерской рождаются мягкие персонажи с собственным настроением.</p>
+        <p>Мы подбираем ткани, выкраиваем детали, сшиваем их, добавляем наполнитель и вышиваем мордочки. Каждую игрушку создаём медленно, внимательно и с огромной любовью.</p>
+        <a class="text-link" href="#care">Узнать, что делает нас особенными →</a>
+      </div>
+    </section>
+
+    <section class="care section" id="care">
+      <div class="section-heading centered">
+        <span class="eyebrow">МАЛЕНЬКИЕ ДЕТАЛИ — БОЛЬШАЯ ЛЮБОВЬ</span>
+        <h2>Почему с нами <em>уютнее?</em></h2>
+        <p>Мы верим, что вещи должны хранить тепло рук</p>
+      </div>
+      <div class="features">
+        <article>
+          <span>🧶</span>
+          <h3>Ручная работа</h3>
+          <p>Каждую игрушку создаём сами — от первой выкройки до последнего стежка</p>
+        </article>
+        <article>
+          <span>🌿</span>
+          <h3>Мягкие материалы</h3>
+          <p>Подбираем приятные на ощупь ткани и безопасный наполнитель</p>
+        </article>
+        <article>
+          <span>💌</span>
+          <h3>С любовью упаковано</h3>
+          <p>Каждый заказ отправляется в красивой упаковке, готовой к подарку</p>
+        </article>
+        <article>
+          <span>✨</span>
+          <h3>Таких больше нет</h3>
+          <p>Небольшие особенности ручной работы делают каждого друга уникальным</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="custom section" id="custom">
+      <div class="custom-copy">
+        <span class="eyebrow">ТВОЯ ИДЕЯ — НАШИ УМЕЛЫЕ РУКИ</span>
+        <h2>Придумаем<br><em>друга вместе?</em></h2>
+        <p>Может, ты давно мечтаешь о лисёнке в полосатом шарфе или о ките цвета вечернего неба? Расскажи нам — и мы обсудим твою задумку</p>
+        <div class="custom-points">
+          <span>✳ Индивидуальный размер</span>
+          <span>✳ Любимые цвета и детали</span>
+          <span>✳ Открытка с именем игрушки</span>
+        </div>
+      </div>
+      <form class="form order-form" id="orderForm">
+        <h3>Расскажи о своей идее</h3>
+        <label>Как тебя зовут
+          <input name="name" type="text" placeholder="Например, Аня" minlength="2" required>
+        </label>
+        <label>Твоя почта
+          <input name="email" type="email" placeholder="hello@example.com" required>
+        </label>
+        <label>Кого будем создавать?
+          <select name="kind" required>
+            <option value="">Выбери персонажа</option>
+            <option>Мишка или зайка</option>
+            <option>Лесной зверёк</option>
+            <option>Сказочный персонаж</option>
+            <option>Есть своя идея!</option>
+          </select>
+        </label>
+        <label>Опиши задумку
+          <textarea name="idea" rows="3" placeholder="Цвет, характер, особенные детали..." minlength="10" required></textarea>
+        </label>
+        <button class="button primary full" type="submit">Отправить задумку ✳</button>
+        <div class="form-result" aria-live="polite"></div>
+        <small>Нажимая кнопку, ты соглашаешься на обработку данных </small>
+      </form>
+    </section>
+
+    <section class="reviews section" id="reviews">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">СЛОВА, КОТОРЫЕ ГРЕЮТ</span>
+          <h2>Нам уже <em>доверяют</em></h2>
+        </div>
+        <div class="review-stars">★★★★★ <small>4,9 / 5 — любовь в каждом отзыве</small></div>
+      </div>
+      <div class="review-grid">
+        <article>
+          <div class="stars">★★★★★</div>
+          <p>«Зайка такая милая, что теперь официально отвечает за моё хорошее настроение. Упаковка — отдельная любовь!»</p>
+          <b>— Полина</b>
+          <small>Заказала зайку Плюшу</small>
+        </article>
+        <article>
+          <div class="stars">★★★★★</div>
+          <p>«Подарила маме мишку, она сначала смеялась, а потом поставила его на самое видное место. Спасибо за уют!»</p>
+          <b>— Катя</b>
+          <small>Заказала мишку Топу</small>
+        </article>
+        <article>
+          <div class="stars">★★★★★</div>
+          <p>«Мне сделали лягушонка по моей картинке! Он получился даже лучше, чем я представляла. Очень бережный подход»</p>
+          <b>— Маша</b>
+          <small>Индивидуальный заказ</small>
+        </article>
+      </div>
+    </section>
+
+    <section class="faq section" id="faq">
+      <div>
+        <span class="eyebrow">ЧТО-ТО ХОЧЕШЬ УТОЧНИТЬ?</span>
+        <h2>Пара важных<br><em>вопросов</em></h2>
+      </div>
+      <div class="faq-list">
+        <details>
+          <summary>Сколько времени создаётся игрушка?<span>+</span></summary>
+          <p>Индивидуальный заказ обычно занимает 1–2 недели.Готовые игрушки отправляем в течение 2–4 рабочих дней.</p>
+        </details>
+        <details>
+          <summary>Можно ли заказать свой дизайн?<span>+</span></summary>
+          <p>Конечно! Заполни форму выше, расскажи о своей задумке — мы свяжемся с тобой и обсудим детали.</p>
+        </details>
+        <details>
+          <summary>Как ухаживать за игрушкой?<span>+</span></summary>
+          <p>Рекомендуем бережную ручную стирку в прохладной воде и сушку на горизонтальной поверхности.</p>
+        </details>
+        <details>
+          <summary>Куда вы доставляете?<span>+</span></summary>
+          <p>Отправляем заказы по всей России. Стоимость и сроки доставки зависят от города.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="contacts section" id="contacts">
+      <div>
+        <span class="eyebrow">БУДЕМ НА СВЯЗИ</span>
+        <h2>Давай дружить<br><em>и обниматься!</em></h2>
+        <p>Есть вопрос, идея или просто хочешь сказать привет? Мы очень рады сообщениям.</p>
+        <a class="contact-email" href="mailto:hello@softly-toys.ru">hello@softly-toys.ru ↗</a>
+        <div class="socials">
+          <a href="#contacts">Telegram</a>
+          <a href="#contacts">ВКонтакте</a>
+          <a href="#contacts">Pinterest</a>
+        </div>
+      </div>
+      <form class="form contact-form" id="contactForm">
+        <h3>Напиши нам 💌</h3>
+        <label>Как к тебе обращаться
+          <input name="name" type="text" placeholder="Твоё имя" minlength="2" required>
+        </label>
+        <label>Электронная почта
+          <input name="email" type="email" placeholder="you@example.com" required>
+        </label>
+        <label>Сообщение
+          <textarea name="message" rows="3" placeholder="Напиши пару слов..." minlength="10" required></textarea>
+        </label>
+        <button class="button primary full" type="submit">Отправить сообщение ↗</button>
+        <div class="form-result" aria-live="polite"></div>
+        <small>Нажимая кнопку, ты соглашаешься на обработку данных </small>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <a class="logo" href="#home">softly<span>✳</span></a>
+    <p>Игрушки с душой. Сделано вручную и с любовью</p>
+    <span>© 2026 SOFTLY · Учебный проект</span>
+  </footer>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
